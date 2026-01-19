@@ -1,0 +1,1 @@
+echo "Mars PLACEHOLDER ENV.SH"
