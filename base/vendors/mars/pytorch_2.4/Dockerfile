@@ -1,4 +1,4 @@
-FROM cr.metax-tech.com/public-library-wb/flagperf-runtime:3.3.0.4-torch2.4-py310-ubuntu22.04-amd64
+FROM registry.cn-shanghai.aliyuncs.com/insi-tech/flagperf-runtime:3.3.0.4-torch2.4-py310-ubuntu22.04-amd64
 ENV PATH=$PATH:/opt/conda/bin
 RUN /bin/bash -c alias python3=python
 RUN /bin/bash -c alias pip3=pip
